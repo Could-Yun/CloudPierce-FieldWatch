@@ -1,0 +1,35 @@
+{
+  "coverage": 0.779,
+  "years": [
+    {
+      "year": 2023,
+      "official_city_wanmu": 154.19,
+      "expected_in_area_wanmu": 120.11
+    },
+    {
+      "year": 2024,
+      "official_city_wanmu": 155.07,
+      "expected_in_area_wanmu": 120.8
+    },
+    {
+      "year": 2025,
+      "official_city_wanmu": 154.95,
+      "expected_in_area_wanmu": 120.71
+    }
+  ],
+  "system_grain_wanmu": 107.28,
+  "expected_wanmu": 120.71,
+  "ratio": 0.889,
+  "verdict": "量级一致",
+  "note": "系统识别的粮食面积与统计公报折算值处于同一量级，未发现系统性偏差。",
+  "system_total_parcel_wanmu": 214.68,
+  "system_pond_wanmu": 2.17,
+  "aquatic_output_wan_ton_2025": 19.65,
+  "caveats": [
+    "统计公报为全市口径，研究区仅覆盖市域 78%，此处按面积比例折算，非严格可比。",
+    "统计公报的粮食播种面积按播种次数计，一年两熟计两次；潜江以单季中稻为主，折算系数接近 1 但非严格等价。",
+    "统计公报为播种面积（麦稻轮作重复计数），本系统为地块面积（每块地每年计一次），两者在一年两熟区不严格等价。",
+    "方案 §6.4 要求的分乡镇散点回归无法进行——潜江统计公报未发布乡镇级农业数据（已核实统计公报栏目全部条目）。"
+  ],
+  "method": "量级一致性判断，不报 R²"
+}
